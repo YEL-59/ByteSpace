@@ -1,0 +1,125 @@
+<svg width="1440" height="488" viewBox="0 0 1440 488" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_34_1161)">
+<rect width="1440" height="488" fill="#003BE2"/>
+<g opacity="0.12">
+<line x1="1" y1="4.37114e-08" x2="0.999955" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="121" y1="4.37114e-08" x2="121" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="241" y1="4.37114e-08" x2="241" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="361" y1="4.37114e-08" x2="361" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="481" y1="4.37114e-08" x2="481" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="601" y1="4.37114e-08" x2="601" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="721" y1="4.37114e-08" x2="721" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="841" y1="4.37114e-08" x2="841" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="961" y1="4.37114e-08" x2="961" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="1081" y1="4.37114e-08" x2="1081" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="1201" y1="4.37114e-08" x2="1201" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="1321" y1="4.37114e-08" x2="1321" y2="1024" stroke="white" stroke-width="2"/>
+<line x1="4.37114e-08" y1="479" x2="1440" y2="479" stroke="white" stroke-width="2"/>
+<line x1="4.37114e-08" y1="359" x2="1440" y2="359" stroke="white" stroke-width="2"/>
+<line x1="4.37114e-08" y1="239" x2="1440" y2="239" stroke="white" stroke-width="2"/>
+<line x1="4.37114e-08" y1="119" x2="1440" y2="119" stroke="white" stroke-width="2"/>
+</g>
+<rect x="1078.03" y="-0.407227" width="188.926" height="188.929" fill="url(#pattern0_34_1161)"/>
+<mask id="mask0_34_1161" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1078" y="-1" width="189" height="190">
+<rect x="1078.03" y="-0.407227" width="188.926" height="188.929" fill="url(#pattern1_34_1161)"/>
+</mask>
+<g mask="url(#mask0_34_1161)">
+<rect x="-96.124" y="-0.407227" width="2500" height="188.929" fill="#D4FB20"/>
+</g>
+<rect x="1106.93" y="289" width="331.535" height="331.535" fill="url(#pattern2_34_1161)"/>
+<mask id="mask1_34_1161" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1106" y="289" width="333" height="332">
+<rect x="1106.93" y="289" width="331.535" height="331.535" fill="url(#pattern3_34_1161)"/>
+</mask>
+<g mask="url(#mask1_34_1161)">
+<rect x="5" y="289" width="2500" height="331.535" fill="#D4FB20"/>
+</g>
+<rect x="-121.581" y="-162" width="386.791" height="386.791" fill="url(#pattern4_34_1161)"/>
+<mask id="mask2_34_1161" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="-122" y="-162" width="388" height="387">
+<rect x="-121.581" y="-162" width="386.791" height="386.791" fill="url(#pattern5_34_1161)"/>
+</mask>
+<g mask="url(#mask2_34_1161)">
+<rect x="-1195" y="-162" width="2500" height="386.791" fill="#D4FB20"/>
+</g>
+<rect width="175.814" height="175.814" transform="matrix(-1 0 0 1 354.628 5)" fill="url(#pattern6_34_1161)"/>
+<mask id="mask3_34_1161" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="178" y="5" width="177" height="176">
+<rect width="175.814" height="175.814" transform="matrix(-1 0 0 1 354.628 5)" fill="url(#pattern7_34_1161)"/>
+</mask>
+<g mask="url(#mask3_34_1161)">
+<rect width="2500" height="175.814" transform="matrix(-1 0 0 1 1535 5)" fill="#F5F5F6"/>
+</g>
+<rect x="-49.9746" y="224.593" width="188.926" height="188.929" fill="url(#pattern8_34_1161)"/>
+<mask id="mask4_34_1161" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="-50" y="224" width="189" height="190">
+<rect x="-49.9746" y="224.593" width="188.926" height="188.929" fill="url(#pattern9_34_1161)"/>
+</mask>
+<g mask="url(#mask4_34_1161)">
+<rect x="-1224.12" y="224.593" width="2500" height="188.929" fill="#F5F5F6"/>
+</g>
+<rect x="16.4082" y="298.259" width="343.684" height="343.689" fill="url(#pattern10_34_1161)"/>
+<mask id="mask5_34_1161" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="16" y="298" width="345" height="344">
+<rect x="16.4082" y="298.259" width="343.684" height="343.689" fill="url(#pattern11_34_1161)"/>
+</mask>
+<g mask="url(#mask5_34_1161)">
+<rect x="-1079.12" y="298.259" width="2500" height="343.689" fill="#D4FB20"/>
+</g>
+<rect x="1222.11" y="5.19873" width="371.822" height="371.828" fill="url(#pattern12_34_1161)"/>
+<mask id="mask6_34_1161" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1222" y="5" width="372" height="373">
+<rect x="1222.11" y="5.19873" width="371.822" height="371.828" fill="url(#pattern13_34_1161)"/>
+</mask>
+<g mask="url(#mask6_34_1161)">
+<rect x="140.876" y="5.19873" width="2500" height="371.828" fill="#F5F5F6"/>
+</g>
+</g>
+<defs>
+<pattern id="pattern0_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<pattern id="pattern1_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<pattern id="pattern2_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image1_34_1161" transform="scale(0.0004)"/>
+</pattern>
+<pattern id="pattern3_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image1_34_1161" transform="scale(0.0004)"/>
+</pattern>
+<pattern id="pattern4_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image2_34_1161" transform="scale(0.0004)"/>
+</pattern>
+<pattern id="pattern5_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image2_34_1161" transform="scale(0.0004)"/>
+</pattern>
+<pattern id="pattern6_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image2_34_1161" transform="scale(0.0004)"/>
+</pattern>
+<pattern id="pattern7_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image2_34_1161" transform="scale(0.0004)"/>
+</pattern>
+<pattern id="pattern8_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image3_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<pattern id="pattern9_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image3_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<pattern id="pattern10_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image4_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<pattern id="pattern11_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image4_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<pattern id="pattern12_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image5_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<pattern id="pattern13_34_1161" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image5_34_1161" transform="scale(0.000400006)"/>
+</pattern>
+<clipPath id="clip0_34_1161">
+<rect width="1440" height="488" fill="white"/>
+</clipPath>
+
+
+
+
+
+
+</defs>
+</svg>
