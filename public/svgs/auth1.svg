@@ -1,0 +1,59 @@
+<svg width="373" height="384" viewBox="0 0 373 384" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect x="0.5" y="0.5" width="372" height="383" rx="23.5" fill="white"/>
+<rect x="0.5" y="0.5" width="372" height="383" rx="23.5" stroke="#CED0D3"/>
+<rect x="16" y="16" width="341" height="195.145" rx="12" fill="#443131"/>
+<rect x="16" y="16" width="341" height="195.145" rx="12" fill="url(#pattern0_49_282)"/>
+<foreignObject x="20" y="158" width="97" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_0_49_282_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="8">
+<rect x="28" y="166" width="81" height="32" rx="16" fill="#F6F6F6" fill-opacity="0.6"/>
+
+</g>
+<foreignObject x="113" y="158" width="125" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_1_49_282_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="8">
+<rect x="121" y="166" width="109" height="32" rx="16" fill="#F6F6F6" fill-opacity="0.6"/>
+
+</g>
+<foreignObject x="234" y="158" width="117" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_2_49_282_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="8">
+<rect x="242" y="166" width="101" height="32" rx="16" fill="#F6F6F6" fill-opacity="0.6"/>
+
+</g>
+
+<path d="M17.584 275H16.864V266.252H17.692V270.32C18.1 269.468 18.892 269.036 19.876 269.036C21.568 269.036 22.552 270.356 22.552 272.108C22.552 273.848 21.544 275.144 19.852 275.144C18.88 275.144 18.076 274.712 17.668 273.812L17.584 275ZM17.704 272.084C17.704 273.428 18.448 274.388 19.72 274.388C20.98 274.388 21.712 273.428 21.712 272.084C21.712 270.752 20.98 269.78 19.72 269.78C18.448 269.78 17.704 270.752 17.704 272.084ZM23.0963 277.532V276.848H23.7323C24.2363 276.848 24.7403 276.812 25.0283 276.032L25.2803 275.348L22.9283 269.192H23.8043L25.6763 274.256L27.5123 269.192H28.3643L25.7003 276.332C25.3643 277.244 24.8003 277.616 23.9723 277.616C23.6243 277.616 23.3603 277.592 23.0963 277.532Z" fill="#4F4F4F"/>
+
+<rect x="16" y="296" width="97" height="32" rx="16" fill="#F5F5F6"/>
+<path d="M41.75 305.333H44.25V318.667H41.75V305.333ZM31.75 313.667H34.25V318.667H31.75V313.667ZM36.75 309.5H39.25V318.667H36.75V309.5Z" fill="#4B4C53"/>
+
+<circle cx="141" cy="312" r="16" fill="url(#pattern1_49_282)"/>
+<circle cx="165" cy="312" r="16" fill="url(#pattern2_49_282)"/>
+<circle cx="189" cy="312" r="16" fill="url(#pattern3_49_282)"/>
+<circle cx="213" cy="312" r="16" fill="url(#pattern4_49_282)"/>
+<circle cx="237" cy="312" r="16" fill="black"/>
+
+
+
+<path d="M316.584 250.372H315.036V253H313.344V250.372H306.612V248.806L312.75 239.986H315.036V248.806H316.584V250.372ZM308.52 248.806H313.344V241.858L308.52 248.806ZM319.541 253.216C318.839 253.216 318.245 252.64 318.245 251.956C318.245 251.254 318.839 250.678 319.541 250.678C320.225 250.678 320.819 251.254 320.819 251.956C320.819 252.64 320.225 253.216 319.541 253.216ZM326.901 253.216C324.237 253.216 322.509 251.524 322.509 248.932H324.255C324.255 250.606 325.281 251.632 326.937 251.632C328.701 251.632 329.835 250.462 329.835 248.698C329.835 247.024 328.773 245.782 326.955 245.782C325.857 245.782 324.849 246.304 324.255 247.042L322.761 246.664L324.345 239.986H330.861V241.606H325.623L324.759 245.062C325.443 244.54 326.307 244.27 327.279 244.27C329.925 244.27 331.635 246.124 331.635 248.626C331.635 251.326 329.709 253.216 326.901 253.216Z" fill="#4F4F4F"/>
+<path d="M347.43 244L345 236L342.57 244H335L341.18 248.41L338.83 256L345 251.31L351.18 256L348.83 248.41L355 244H347.43Z" fill="#D4FB20"/>
+<defs>
+<pattern id="pattern0_49_282" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_49_282" transform="matrix(0.00146628 0 0 0.0025622 0 -0.0816201)"/>
+</pattern>
+<clipPath id="bgblur_0_49_282_clip_path" transform="translate(-20 -158)"><rect x="28" y="166" width="81" height="32" rx="16"/>
+</clipPath><clipPath id="bgblur_1_49_282_clip_path" transform="translate(-113 -158)"><rect x="121" y="166" width="109" height="32" rx="16"/>
+</clipPath><clipPath id="bgblur_2_49_282_clip_path" transform="translate(-234 -158)"><rect x="242" y="166" width="101" height="32" rx="16"/>
+</clipPath><pattern id="pattern1_49_282" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image1_49_282" transform="scale(0.005)"/>
+</pattern>
+<pattern id="pattern2_49_282" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image2_49_282" transform="scale(0.005)"/>
+</pattern>
+<pattern id="pattern3_49_282" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image3_49_282" transform="scale(0.005)"/>
+</pattern>
+<pattern id="pattern4_49_282" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image4_49_282" transform="scale(0.00333333)"/>
+</pattern>
+
+
+
+
+
+</defs>
+</svg>
