@@ -1,0 +1,14 @@
+<svg width="216" height="216" viewBox="0 0 216 216" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<mask id="mask0_34_983" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="216" height="216">
+<rect width="216" height="216" fill="url(#pattern0_34_983)"/>
+</mask>
+<g mask="url(#mask0_34_983)">
+<rect x="-1160" width="2500" height="216" fill="#D4FB20"/>
+</g>
+<defs>
+<pattern id="pattern0_34_983" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_34_983" transform="scale(0.0004)"/>
+</pattern>
+
+</defs>
+</svg>
